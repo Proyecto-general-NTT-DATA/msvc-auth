@@ -9,5 +9,4 @@ class MsvcAuthApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
